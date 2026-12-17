@@ -1,0 +1,8 @@
+{
+  "name": "Fábrica de Canais com IA",
+  "description": "Plataforma de curso prática para planejar, produzir e organizar canais automatizados com inteligência artificial para Instagram, TikTok e YouTube.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
